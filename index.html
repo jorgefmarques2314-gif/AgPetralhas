@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AG Expresso Petrallas</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+  <style>
+    body {
+      font-family: 'Source Sans Pro', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Archivo Black', sans-serif;
+    }
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: #003366 !important;
+    }
+    .swiper-pagination-bullet-active {
+      background-color: #003366 !important;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50 py-4 px-6 flex justify-between items-center">
+    <div class="flex items-center space-x-10">
+      <img src="https://i.ibb.co/zHJDhjzD/Chat-GPT-Image-29-de-set-de-2025-13-33-29.png" alt="Logo" class="h-12 object-contain">
+      <div class="hidden md:flex space-x-6">
+        <a href="#home" class="text-[#003366] font-semibold hover:text-red-600 transition">Início</a>
+        <a href="#sobre" class="text-[#003366] font-semibold hover:text-red-600 transition">Sobre Nós</a>
+        <a href="#servicos" class="text-[#003366] font-semibold hover:text-red-600 transition">Serviços</a>
+        <a href="#operacao" class="text-[#003366] font-semibold hover:text-red-600 transition">Operação</a>
+        <a href="#galeria" class="text-[#003366] font-semibold hover:text-red-600 transition">Galeria</a>
+        <a href="#depoimentos" class="text-[#003366] font-semibold hover:text-red-600 transition">Depoimentos</a>
+        <a href="#contato" class="text-[#003366] font-semibold hover:text-red-600 transition">Contato</a>
+      </div>
+    </div>
+    <a href="https://wa.me/5567992611868" target="_blank"
+       class="bg-[#E30613] hover:bg-[#c10511] text-white px-5 py-2 rounded-full font-bold transition transform hover:scale-105">
+      Cotação
+    </a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative pt-24 pb-20 bg-black bg-opacity-20">
+    <img src="https://wasaki.com.br/wp-content/uploads/2022/11/modais-de-transporte-no-Brasil.jpg" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover z-0">
+    <div class="container mx-auto relative z-10 text-center text-white py-24 px-4">
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-4">AG Expresso Petrallas</h1>
+      <p class="text-xl md:text-2xl italic mb-2">“Deus Abençoe o trabalho de nossas mãos!”</p>
+      <p class="max-w-2xl mx-auto text-lg mb-8">Transporte aéreo e rodoviário de cargas com informação em tempo real e agilidade.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="https://wa.me/5567992611868" target="_blank"
+           class="bg-[#E30613] hover:bg-[#c10511] text-white px-6 py-3 rounded-full font-bold transition transform hover:scale-105">
+          WhatsApp
+        </a>
+        <a href="https://www.instagram.com/agexpressopetrallas?igsh=MWc3aHJrcmltbXBuMw==" target="_blank"
+           class="bg-white text-[#003366] border border-[#003366] hover:bg-[#f0f0f0] px-6 py-3 rounded-full font-bold transition transform hover:scale-105">
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Nós -->
+  <section id="sobre" class="py-16 bg-white">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+      <img src="https://i.ibb.co/20YMsgxN/Whats-App-Image-2025-09-29-at-15-17-56.jpg" alt="Sobre Nós" class="md:w-1/2 rounded-lg shadow-md">
+      <div class="md:w-1/2">
+        <h2 class="text-3xl text-[#003366] font-bold mb-4">Sobre Nós</h2>
+        <p class="text-lg leading-relaxed">
+          A AG Expresso Petrallas, sediada em Campo Grande – MS, atua com transporte de cargas aéreas e rodoviárias, atendendo transportadores e operadores logísticos de todo o Brasil.<br><br>
+          Somos Base DFL, realizando transferências de cargas de Campo Grande para quase todo o país.<br><br>
+          Nosso foco é informação em tempo real e agilidade em cada etapa, com transparência e honestidade como princípios de relacionamento.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl text-[#003366] font-bold text-center mb-10">Nossos Serviços</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div class="bg-white p-6 rounded-lg shadow-md cursor-pointer hover:shadow-xl transition"
+             onclick="openModal('modalRodoviario')">
+          <h3 class="text-xl font-bold mb-2">Transporte Rodoviário</h3>
+          <p>Orientado à agilidade e informação em tempo real...</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md cursor-pointer hover:shadow-xl transition"
+             onclick="openModal('modalAereo')">
+          <h3 class="text-xl font-bold mb-2">Transporte Aéreo</h3>
+          <p>Solução para urgência e prazo crítico...</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md cursor-pointer hover:shadow-xl transition"
+             onclick="openModal('modalLogistica')">
+          <h3 class="text-xl font-bold mb-2">Logística Dedicada</h3>
+          <p>Operações dedicadas com rotas fixas...</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white p-4 rounded shadow text-center">Entregas e Coletas</div>
+        <div class="bg-white p-4 rounded shadow text-center">Fracionadas</div>
+        <div class="bg-white p-4 rounded shadow text-center">Armazenagem</div>
+        <div class="bg-white p-4 rounded shadow text-center">Carga e Descarga</div>
+        <div class="bg-white p-4 rounded shadow text-center">Roteirização</div>
+        <div class="bg-white p-4 rounded shadow text-center">Embalagem</div>
+        <div class="bg-white p-4 rounded shadow text-center">Paletização</div>
+        <div class="bg-white p-4 rounded shadow text-center">Embarque Aéreo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <div id="modalRodoviario" class="fixed hidden inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-lg max-w-2xl w-full p-6 relative">
+      <button onclick="closeModal('modalRodoviario')" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+        <i data-feather="x"></i>
+      </button>
+      <h3 class="text-xl font-bold mb-4">Transporte Rodoviário</h3>
+      <p>O Transporte Rodoviário da AG Expresso Petrallas é orientado à agilidade e informação em tempo real, pensado para transportadores e operadores logísticos que precisam de uma transferência eficiente entre origens, nossa base em Campo Grande–MS e destinos em quase todo o Brasil. [...]</p>
+    </div>
+  </div>
+
+  <div id="modalAereo" class="fixed hidden inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-lg max-w-2xl w-full p-6 relative">
+      <button onclick="closeModal('modalAereo')" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+        <i data-feather="x"></i>
+      </button>
+      <h3 class="text-xl font-bold mb-4">Transporte Aéreo</h3>
+      <p>O Transporte Aéreo é a solução para urgência e prazo crítico. A AG Expresso Petrallas coordena a transferência até o modal aéreo e o retorno do status ao parceiro, sempre com informação em tempo real. [...]</p>
+    </div>
+  </div>
+
+  <div id="modalLogistica" class="fixed hidden inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-lg max-w-2xl w-full p-6 relative">
+      <button onclick="closeModal('modalLogistica')" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+        <i data-feather="x"></i>
+      </button>
+      <h3 class="text-xl font-bold mb-4">Logística Dedicada</h3>
+      <p>Para transportadores e operadores que precisam de rotina estável, criamos operações dedicadas com rotas fixas, ponto focal único e processos combinados. [...]</p>
+    </div>
+  </div>
+
+  <!-- Operação -->
+  <section id="operacao" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl text-[#003366] font-bold text-center mb-6">Operação (Base DFL)</h2>
+      <p class="text-center text-lg mb-10 max-w-3xl mx-auto">
+        Somos Base DFL em Campo Grande – MS. Nossa função é transferir cargas entre transportadores parceiros e destinos em quase todo o Brasil, sempre com agilidade e informação em tempo real.
+      </p>
+      <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center list-disc pl-5 md:pl-0">
+        <li class="bg-gray-100 p-4 rounded shadow">Recebimento</li>
+        <li class="bg-gray-100 p-4 rounded shadow">Conferência</li>
+        <li class="bg-gray-100 p-4 rounded shadow">Saída</li>
+        <li class="bg-gray-100 p-4 rounded shadow">Transferência</li>
+        <li class="bg-gray-100 p-4 rounded shadow">Chegada</li>
+        <li class="bg-gray-100 p-4 rounded shadow">Comunicação em Tempo Real</li>
+        <li class="bg-gray-100 p-4 rounded shadow col-span-1 md:col-span-3">Previsibilidade e Redução de Gargalos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Vídeos -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row gap-8">
+      <div class="md:w-1/2">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="md:w-1/2 bg-white p-6 rounded shadow">
+        <h3 class="text-2xl font-bold text-[#003366] mb-4">Mais vídeos em breve</h3>
+        <p class="mb-6">Acompanhe nossas redes sociais para novidades e bastidores de operações.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="https://wa.me/5567992611868" target="_blank"
+             class="bg-[#E30613] hover:bg-[#c10511] text-white px-5 py-2 rounded-full font-bold transition transform hover:scale-105">
+            WhatsApp
+          </a>
+          <a href="https://www.instagram.com/agexpressopetrallas?igsh=MWc3aHJrcmltbXBuMw==" target="_blank"
+             class="bg-white text-[#003366] border border-[#003366] hover:bg-[#f0f0f0] px-5 py-2 rounded-full font-bold transition transform hover:scale-105">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl text-[#003366] font-bold text-center mb-10">Galeria</h2>
+      <div class="swiper gallery-swiper">
+        <div class="swiper-wrapper">
+          <!-- Placeholder Images -->
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/1" alt="Imagem 1" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/2" alt="Imagem 2" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/3" alt="Imagem 3" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/4" alt="Imagem 4" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/5" alt="Imagem 5" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/6" alt="Imagem 6" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/7" alt="Imagem 7" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/8" alt="Imagem 8" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/9" alt="Imagem 9" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/10" alt="Imagem 10" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/11" alt="Imagem 11" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/12" alt="Imagem 12" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/13" alt="Imagem 13" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/14" alt="Imagem 14" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/15" alt="Imagem 15" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/16" alt="Imagem 16" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/17" alt="Imagem 17" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/18" alt="Imagem 18" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/19" alt="Imagem 19" class="rounded shadow w-full h-auto"></div>
+          <div class="swiper-slide"><img src="http://static.photos/transportation/640x360/20" alt="Imagem 20" class="rounded shadow w-full h-auto"></div>
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl text-[#003366] font-bold text-center mb-10">Depoimentos</h2>
+      <div class="swiper testimonials-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Serviço impecável do início ao fim. Comunicação clara e prazos respeitados.”</p>
+            <p class="mt-4 font-semibold">— Juliana R.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Entregaram exatamente no prazo combinado e com total transparência.”</p>
+            <p class="mt-4 font-semibold">— Ricardo S.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Equipe atenciosa e pronta para resolver. Me senti acompanhado o tempo todo.”</p>
+            <p class="mt-4 font-semibold">— Carla T.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Acompanhei minha carga em tempo real. Operação ágil e sem dor de cabeça.”</p>
+            <p class="mt-4 font-semibold">— André V.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Transporte rápido e seguro, como prometido. Parceria que dá tranquilidade.”</p>
+            <p class="mt-4 font-semibold">— Fernanda M.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“A honestidade e a clareza da AG Expresso fazem toda a diferença.”</p>
+            <p class="mt-4 font-semibold">— Lucas D.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Meus clientes ficaram satisfeitos graças à pontualidade deles.”</p>
+            <p class="mt-4 font-semibold">— Patrícia L.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Comunicação direta e eficiente, o que mais valorizo num parceiro.”</p>
+            <p class="mt-4 font-semibold">— Marcos P.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Para urgência, confio neles. Agilidade e informação em tempo real.”</p>
+            <p class="mt-4 font-semibold">— João F.</p>
+          </div>
+          <div class="swiper-slide bg-white p-6 rounded shadow text-center">
+            <p class="italic">“Profissionalismo e dedicação do começo ao fim. Recomendo.”</p>
+            <p class="mt-4 font-semibold">— Amanda K.</p>
+          </div>
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 bg-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl text-[#003366] font-bold mb-8">Contato</h2>
+      <div class="flex flex-wrap justify-center gap-6 mb-8">
+        <a href="https://wa.me/5567992611868" target="_blank" class="flex items-center gap-2 text-[#003366] hover:text-red-600">
+          <i data-feather="message-circle"></i> WhatsApp
+        </a>
+        <a href="tel:+5567992611868" class="flex items-center gap-2 text-[#003366] hover:text-red-600">
+          <i data-feather="phone"></i> (67) 99261-1868
+        </a>
+        <a href="mailto:gislaine@gpapetrallas.com.br" class="flex items-center gap-2 text-[#003366] hover:text-red-600">
+          <i data-feather="mail"></i> gislaine@gpapetrallas.com.br
+        </a>
+        <a href="https://www.instagram.com/agexpressopetrallas?igsh=MWc3aHJrcmltbXBuMw==" target="_blank"
+           class="flex items-center gap-2 text-[#003366] hover:text-red-600">
+          <i data-feather="instagram"></i> @agexpressopetrallas
+        </a>
+      </div>
+      <p class="text-lg mb-2">Rua Anicuns, 323 – Bairro Guanandi II – Campo Grande/MS</p>
+      <p class="text-lg">Segunda a sexta, 08:00 às 18:00</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="bg-[#003366] text-white py-10">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+        <img src="https://i.ibb.co/zHJDhjzD/Chat-GPT-Image-29-de-set-de-2025-13-33-29.png" alt="Logo Footer" class="h-12 mb-4 md:mb-0">
+        <div class="flex flex-wrap justify-center gap-4 mb-4 md:mb-0">
+          <a href="#home" class="hover:text-red-400">Início</a>
+          <a href="#sobre" class="hover:text-red-400">Sobre Nós</a>
+          <a href="#servicos" class="hover:text-red-400">Serviços</a>
+          <a href="#operacao" class="hover:text-red-400">Operação</a>
+          <a href="#galeria" class="hover:text-red-400">Galeria</a>
+          <a href="#depoimentos" class="hover:text-red-400">Depoimentos</a>
+          <a href="#contato" class="hover:text-red-400">Contato</a>
+        </div>
+        <div class="flex gap-4">
+          <a href="https://wa.me/5567992611868" target="_blank" class="hover:text-red-400">
+            <i data-feather="message-circle"></i>
+          </a>
+          <a href="mailto:gislaine@gpapetrallas.com.br" class="hover:text-red-400">
+            <i data-feather="mail"></i>
+          </a>
+          <a href="https://www.instagram.com/agexpressopetrallas?igsh=MWc3aHJrcmltbXBuMw==" target="_blank" class="hover:text-red-400">
+            <i data-feather="instagram"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-center border-t border-gray-600 pt-4">
+        <p>Campo Grande – MS • Segunda a sexta: 08:00 às 18:00</p>
+        <p class="mt-2 text-sm">Site desenvolvido pela X7</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script>
+    feather.replace();
+
+    // Gallery Swiper
+    new Swiper('.gallery-swiper', {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        768: {
+          slidesPerView: 3,
+        }
+      }
+    });
+
+    // Testimonials Swiper
+    new Swiper('.testimonials-swiper', {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      loop: true,
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+        }
+      }
+    });
+
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
